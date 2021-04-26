@@ -1,5 +1,7 @@
 ![GL](https://github.com/alibaba/graph-learn/blob/master/docs/images/graph-learn.png)
 
+***
+
 # 介绍
 
 **Graph-Learn(GL，原AliGraph)** 是面向大规模图神经网络的研发和应用而设计的一款分布式框架，
@@ -39,17 +41,6 @@ Apache License 2.0。
 **GL**孵化于阿里巴巴内部，由计算平台事业部-PAI团队、新零售智能引擎-智能计算实验室、安全部-数据与算法团队共同研发。
 研发过程中收到很多有价值的反馈，代码也依赖了以下开源社区的优秀项目，一并感谢。
 
-*  [protobuf](https://github.com/protocolbuffers/protobuf)
+如果你在使用**GL**过程中遇到什么问题，请留言或发信至graph-learn@list.alibaba-inc.com。
 
-*  [grpc](https://github.com/grpc/grpc)
-
-*  [glog](https://github.com/google/glog)
-
-*  [googletest](https://github.com/google/googletest)
-
-*  [TensorFlow](https://github.com/tensorflow/tensorflow)
-
-*  [pybind11](https://github.com/pybind/pybind11)
-
-
-如果你在使用**GL**过程中遇到什么问题，请留言或发信至graph-learn@list.alibaba-inc.com，也欢迎贡献代码。
+欢迎贡献代码。

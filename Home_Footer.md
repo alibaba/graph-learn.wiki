@@ -1,1 +1,0 @@
-![](https://github.com/alibaba/graph-learn/blob/master/docs/images/graph-learn.png)

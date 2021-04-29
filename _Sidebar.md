@@ -15,3 +15,6 @@
 * ### [算法层](https://github.com/alibaba/graph-learn/wiki/%E7%AE%97%E6%B3%95%E5%B1%82)
 * ### [应用层](https://github.com/alibaba/graph-learn/wiki/%E5%BA%94%E7%94%A8%E5%B1%82)
 * ### [训练器](https://github.com/alibaba/graph-learn/wiki/%E8%AE%AD%E7%BB%83%E5%99%A8)
+## 高级扩展
+* ### [接入新的数据源](https://github.com/alibaba/graph-learn/wiki/)
+* ### [实现一种采样算子](https://github.com/alibaba/graph-learn/wiki/)
